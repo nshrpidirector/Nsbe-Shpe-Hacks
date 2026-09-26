@@ -80,12 +80,12 @@ export function Navbar() {
           ))}
         </nav>
 
-        {/* <a
-          href="/#register"
+        <a
+          href="https://nsh-rpi-2027.devpost.com/"
           className="hidden rounded-2xl border border-border/70 px-6 py-3 text-sm font-black uppercase tracking-[0.28em] text-foreground transition hover:border-primary/70 hover:text-primary md:block"
         >
           Register &gt;_
-        </a> */}
+        </a>
 
         <button
           type="button"
@@ -107,7 +107,7 @@ export function Navbar() {
               <MobileLink key={link.href} {...link} onClick={() => setOpen(false)} />
             ))}
             <a
-              href="/#register"
+              href="https://nsh-rpi-2027.devpost.com/"
               className="mt-2 rounded-md bg-primary px-4 py-2 text-center font-semibold text-primary-foreground"
               onClick={() => setOpen(false)}
             >

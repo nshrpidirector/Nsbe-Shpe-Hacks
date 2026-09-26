@@ -94,9 +94,17 @@ function Index() {
             </div>
           </div>
 
-          <p className="mt-7 text-center text-xl font-black text-[#52d7ff] md:text-3xl">
-            Registration opens in October 2026
-          </p>
+          <div id="register" className="mt-7 scroll-mt-24 text-center">
+            <p className="text-xl font-black text-cyan md:text-3xl">
+              Registration is open!
+            </p>
+            <a
+              href="https://nsh-rpi-2027.devpost.com/"
+              className="mt-5 inline-flex rounded-xl border border-primary bg-primary px-7 py-4 text-base font-black uppercase tracking-wider text-primary-foreground transition hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            >
+              Register on Devpost &gt;_
+            </a>
+          </div>
         </div>
       </section>
 
@@ -276,8 +284,15 @@ function Index() {
                 },
                 {
                   question: "How do I apply?",
-                  answer:
-                    "Applications will open in October 2026. When applications go live, we will share the Devpost link.",
+                  answer: (
+                    <>
+                      Registration is open! Visit our{" "}
+                      <a href="https://nsh-rpi-2027.devpost.com/" className="text-cyan underline underline-offset-4 hover:text-primary">
+                        Devpost page
+                      </a>{" "}
+                      to register for NSH @ RPI 2027.
+                    </>
+                  ),
                 },
                 {
                   question: "Is there a cost to participate?",

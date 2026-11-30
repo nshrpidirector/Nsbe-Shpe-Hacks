@@ -280,7 +280,7 @@ function Index() {
                 {
                   question: "Who can apply?",
                   answer:
-                    "NSH @ RPI is open to undergraduate and graduate students, students at nearby colleges in New York's Capital Region, and anyone who graduated within the past year after Fall 2025.",
+                    "NSH @ RPI is open to high school students, undergraduate and graduate students, students at nearby colleges in New York's Capital Region, and anyone who graduated within the past year after Fall 2025.",
                 },
                 {
                   question: "How do I apply?",
@@ -308,6 +308,42 @@ function Index() {
                   question: "If I graduated, can I be a mentor or judge?",
                   answer:
                     "Yes. Mentor and judge applications will be shared later through a separate link.",
+                },
+              ]}
+            />
+            <FAQGroup
+              title="High School Participation"
+              accent="text-cyan"
+              questions={[
+                {
+                  question: "Can high school students participate?",
+                  answer:
+                    "High school students are welcome to participate in NSH @ RPI 2027! No previous programming or hackathon experience is required.",
+                },
+                {
+                  question: "Which days will high school students attend?",
+                  answer:
+                    "Students will participate on both Saturday, January 30, and Sunday, January 31. Students must leave the event venue at the designated departure time on Saturday and may return on Sunday at the designated arrival time.",
+                },
+                {
+                  question: "Can high school participants stay overnight?",
+                  answer:
+                    "High school participants are not permitted to stay overnight at the hackathon under any circumstances.",
+                },
+                {
+                  question: "Is parent or guardian consent required?",
+                  answer:
+                    "Participants under 18 must complete all required parent or guardian consent forms.",
+                },
+                {
+                  question: "Can high school students register at the event?",
+                  answer:
+                    "Registration must be completed before the official registration deadline. Walk-ins will not be accepted.",
+                },
+                {
+                  question: "When will additional participation details be shared?",
+                  answer:
+                    "Additional information regarding arrival and departure times, parental consent forms, and participation requirements will be communicated before the event.",
                 },
               ]}
             />

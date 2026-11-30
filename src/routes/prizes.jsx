@@ -8,7 +8,7 @@ export const Route = createFileRoute("/prizes")({
       {
         name: "description",
         content:
-          "Prize details for the NSBE x SHPE Hackathon at RPI will be announced closer to the event.",
+          "Explore podium prizes, category awards, and check-in gift card raffles at the NSBE x SHPE Hackathon at RPI.",
       },
     ],
   }),
@@ -17,51 +17,51 @@ export const Route = createFileRoute("/prizes")({
 const podium = [
   {
     place: "1st",
-    prize: "To be announced",
+    prize: "$1,000",
     color: "bg-primary text-primary-foreground",
   },
   {
     place: "2nd",
-    prize: "To be announced",
+    prize: "$700",
     color: "bg-cyan text-background",
   },
   {
     place: "3rd",
-    prize: "To be announced",
+    prize: "$500",
     color: "bg-amber text-accent-foreground",
   },
 ];
 
 const tracks = [
   {
-    name: "Best Social Impact Hack",
-    prize: "TBD",
+    name: "Best Social Impact",
+    prize: "$300",
     desc: "Tech that makes communities stronger.",
   },
   {
-    name: "Best AI/ML Hack",
-    prize: "TBD",
-    desc: "Most creative use of modern AI.",
-  },
-  {
     name: "Best Hardware Hack",
-    prize: "TBD",
-    desc: "Build something physical, connected, or delightfully practical.",
+    prize: "$300",
+    desc: "Bring your ideas into the physical world.",
   },
   {
-    name: "Best Beginner Hack",
-    prize: "TBD",
-    desc: "First-time hackers only.",
+    name: "Best Game / Interactive Experience",
+    prize: "$300",
+    desc: "Create a game or experience that invites people to play and explore.",
   },
   {
-    name: "Best Design",
-    prize: "TBD",
-    desc: "Polish, clarity, and thoughtful user experience.",
+    name: "Best Mobile App",
+    prize: "$300",
+    desc: "Build a standout experience for mobile devices.",
   },
   {
-    name: "People's Choice",
-    prize: "TBD",
-    desc: "Voted by your fellow hackers.",
+    name: "Best High School Hack",
+    prize: "$350",
+    desc: "Celebrating projects built by high school hackers.",
+  },
+  {
+    name: "Best Solo Hack",
+    prize: "Physical prize + $150",
+    desc: "Recognizing a standout project built by one hacker.",
   },
 ];
 
@@ -72,24 +72,26 @@ function PrizesPage() {
         &gt; prize_pool.exe
       </p>
       <h1 className="text-4xl md:text-5xl font-bold">Prizes</h1>
-      <p className="mt-3 text-muted-foreground max-w-2xl">
-        Prize details are still being finalized with sponsors and will be
-        announced closer to the event.
-      </p>
 
       <div className="mt-12 grid md:grid-cols-3 gap-6">
         {podium.map((p) => (
           <div key={p.place} className={`rounded-2xl p-8 ${p.color}`}>
             <div className="text-sm font-semibold opacity-80">
-              Grand Prize
+              Overall Placement
             </div>
             <div className="text-5xl font-bold mt-2">{p.place}</div>
-            <div className="mt-4 font-medium">{p.prize}</div>
+            <div className="mt-4 text-3xl font-bold">{p.prize}</div>
           </div>
         ))}
       </div>
 
-      <h2 className="mt-16 text-2xl font-bold">Track Prizes</h2>
+      <h2 className="mt-16 text-2xl font-bold">Category Awards</h2>
+      <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+        All eligible project submissions are automatically considered for 1st,
+        2nd, and 3rd place. To enter a category award, select the corresponding
+        prize track when submitting your project on Devpost. Choose each track
+        you want your project to be considered for.
+      </p>
       <div className="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {tracks.map((t) => (
           <div
@@ -103,7 +105,13 @@ function PrizesPage() {
         ))}
       </div>
 
-
+      <section className="mt-12 rounded-2xl border border-amber/40 bg-card p-6 md:p-8">
+        <p className="font-mono text-sm text-amber">&gt; check_in.bonus</p>
+        <h2 className="mt-3 text-2xl font-bold">Check-In Gift Card Raffle</h2>
+        <p className="mt-3 text-muted-foreground">
+          Check in at the event for a chance to win gift cards in our raffle.
+        </p>
+      </section>
     </div>
   );
 }

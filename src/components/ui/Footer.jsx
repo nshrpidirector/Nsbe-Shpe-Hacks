@@ -8,6 +8,7 @@ const exploreLinks = [
 const communityLinks = [
   { href: "/sponsors", label: "Sponsors" },
   { href: "/about#team", label: "Team" },
+  { href: "/#judge", label: "Become a Judge" },
   { href: "/get-involved", label: "Get Involved" },
   { href: "https://www.instagram.com/rpinsbeshpe_hacks/", label: "Instagram" },
   { href: "mailto:nshrpi.director@gmail.com", label: "Contact" },

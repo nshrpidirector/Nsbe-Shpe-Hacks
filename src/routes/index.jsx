@@ -221,6 +221,24 @@ function Index() {
         </div>
       </section>
 
+      <section id="judge" className="max-w-7xl mx-auto px-6 py-20 scroll-mt-24">
+        <div className="terminal-window p-8 md:p-12">
+          <h2 className="text-3xl md:text-4xl font-bold">Judge at NSBE × SHPE Hacks</h2>
+          <p className="mt-4 max-w-xl text-muted-foreground">
+            Interested in reviewing student projects and giving teams feedback?
+            Tell us a little about yourself.
+          </p>
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSflEjPhmFLVzsLe-6241r_VMnLBJ_YG_SNYPEYolz3lpJmMmA/viewform"
+            target="_blank"
+            rel="noreferrer"
+            className="mt-6 inline-block border border-primary bg-primary px-6 py-3 font-bold uppercase text-primary-foreground transition hover:opacity-90"
+          >
+            [ Judge Interest Form ]
+          </a>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section
         id="faq"
@@ -307,7 +325,7 @@ function Index() {
                 {
                   question: "If I graduated, can I be a mentor or judge?",
                   answer:
-                    "Yes. Mentor and judge applications will be shared later through a separate link.",
+                    "Yes. Use the Judge Interest Form above to express interest in judging. Mentor applications will be shared separately.",
                 },
               ]}
             />
